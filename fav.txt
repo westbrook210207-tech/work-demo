@@ -1,9 +1,6 @@
-<<<<<<< HEAD
 pizza
 ham
 jam
-=======
 trans 1 
 trans 2
 trans 3
->>>>>>> movie
